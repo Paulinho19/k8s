@@ -1,0 +1,18 @@
+#Criar 1 POD com dois contâineres. 1 server ngnix e 1 server redis
+
+apiVersion: 1
+kind: Pod
+metadata:
+    name: rss-site
+    labels:
+      app: web
+spec:
+  containers:
+    - name: front-end
+      image: nginx-container
+      ports:
+        - containerPort: 80
+    - name: redis-container
+      image: redis:5.0.4
+      ports:
+        - containerPort: 6379

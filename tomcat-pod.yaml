@@ -1,0 +1,11 @@
+#criação de um pod com o servidor tomcat rodando
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tomcat-pod
+  labels:
+    apps: app-java
+spec:
+  containers:
+    - name: container-tomcat
+      image: tomcat
